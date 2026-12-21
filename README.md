@@ -55,7 +55,7 @@ ModSync/
 │   └── REPLICATION_LOG.md # 开源复刻与多环境部署踩坑记录
 ├── .github/            # GitHub Issue 模板
 ├── install.sh          # Linux 一键自动化部署脚本
-├── LICENSE             # MIT 许可协议
+├── LICENSE             # MIT + NO CLAUDE 许可协议（MITNC-1.0）
 └── README.md
 ```
 
@@ -138,4 +138,4 @@ chmod +x install.sh && ./install.sh
 
 ## 许可协议
 
-本项目基于 [MIT License](LICENSE) 开源。
+本项目采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)。

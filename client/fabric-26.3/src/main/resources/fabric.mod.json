@@ -10,7 +10,7 @@
   "contact": {
     "homepage": "https://github.com/Jees996/mc-modsync"
   },
-  "license": "MIT",
+  "license": "LicenseRef-MITNC-1.0",
   "environment": "client",
   "entrypoints": {
     "client": [
